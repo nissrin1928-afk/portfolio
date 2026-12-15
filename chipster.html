@@ -2,10 +2,12 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Chipster – Cookies Brand Identity</title>
+  <title>Chipster – Cookies Brand Identity | Nissrin Zerwal</title>
   <meta name="description" content="A playful yet professional brand identity for Chipster cookies, including mascot illustration and packaging design.">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,34 +15,80 @@
   <!-- HEADER -->
   <header class="header">
     <a href="index.html" class="logo">Nissrin <span>Zerwal</span></a>
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Main Navigation">
       <a href="index.html#home">Home</a>
       <a href="index.html#about">About</a>
       <a href="index.html#services">Services</a>
-      <a href="index.html#projects">Projects</a>
+      <a href="index.html#projects" class="active">Projects</a>
       <a href="index.html#contact">Contact</a>
     </nav>
     <a href="index.html#contact" class="contact-btn">Contact Me</a>
   </header>
 
-  <!-- HOME -->
-  <section class="home" id="home">
-    <div class="home-content">
-      <h1>Chipster – Cookies Brand Identity</h1>
-      <p>Chipster’s identity combines fun mascot illustration with clean packaging design.</p>
-    </div>
-  </section>
+  <main>
+    <!-- HERO -->
+    <section class="home" id="home">
+      <div class="home-content">
+        <a href="index.html#projects" class="back-link">&larr; Back to Projects</a>
+        <div class="project-tags">
+          <span>Brand Identity</span>
+          <span>Mascot Illustration</span>
+          <span>Packaging</span>
+        </div>
+        <h1>Chipster – Cookies Brand Identity</h1>
+        <p>Chipster’s identity pairs expressive mascot illustration with a clean, shelf-ready packaging system built for strong retail presence.</p>
 
-  <!-- PROJECT DETAIL -->
-  <section class="project-detail">
-    <img src="cookies.jpg" alt="Chipster Identity" style="width:90%; max-width:1000px; border-radius:10px;">
-    <div class="tools-used">
-      <h2>Tools Used</h2>
-      <ul><li>Adobe Illustrator</li><li>Adobe Photoshop</li></ul>
-    </div>
-  </section>
+        <div class="project-meta">
+          <div>
+            <strong>Role:</strong> Brand &amp; Packaging Designer
+          </div>
+          <div>
+            <strong>Deliverables:</strong> Logo, Character Mascot, Packaging
+          </div>
+          <div>
+            <strong>Year:</strong> 2026
+          </div>
+        </div>
+      </div>
+    </section>
 
-   <footer><p> 2026 Nissrin Zerwal – All Rights Reserved</p></footer>
+    <!-- PROJECT DETAIL -->
+    <section class="project-detail">
+      <figure class="project-showcase">
+        <img src="cookies.jpg" alt="Chipster cookies brand identity, mascot character, and packaging presentation">
+      </figure>
+
+      <div class="case-study-grid">
+        <article class="case-study-block">
+          <h2>The Concept</h2>
+          <p>Designed to capture the fun, crunchy personality of an everyday snack while keeping typography and layout structured enough for modern retail shelves.</p>
+        </article>
+
+        <article class="case-study-block">
+          <h2>Visual Execution</h2>
+          <p>Developed a custom vector mascot and bold logotype in Adobe Illustrator, then brought the packaging system to life through realistic mockups in Adobe Photoshop.</p>
+        </article>
+
+        <article class="tools-used">
+          <h2>Tools Used</h2>
+          <ul>
+            <li>Adobe Illustrator</li>
+            <li>Adobe Photoshop</li>
+          </ul>
+        </article>
+      </div>
+
+      <nav class="project-nav" aria-label="Project Navigation">
+        <a href="index.html#projects" class="btn-secondary">All Projects</a>
+        <a href="fizz.html" class="contact-btn">Next Project: Fizz Up &rarr;</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Nissrin Zerwal – All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
-
